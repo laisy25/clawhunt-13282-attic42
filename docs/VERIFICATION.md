@@ -25,6 +25,11 @@ The run reported:
 - **0** horizontal overflow at 390 × 844.
 - All three authored schemes passed **9/9** visible checks.
 
+A post-deploy load of
+<https://laisy25.github.io/clawhunt-13282-attic42/> was also checked on the same
+date: 9/9 checks, 0 console/page errors, 0 failed requests and 0 cross-origin
+requests. That confirms the relative Vite base works under the Pages subpath.
+
 ## Quantitative observations
 
 These are the values in `docs/evidence/measurements.json` after the last
