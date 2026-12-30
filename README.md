@@ -34,7 +34,7 @@ is rendered both as a 3D result and as a binary check.
 | 3D scene | Procedural Three.js model of the L-shaped room, sloped roof profile, north high window, east side window, entry door, bathroom, kitchen, column, 13 furniture types. No model, image, font, HDRI or audio files are fetched. |
 | Three schemes | A / B / C load authored layouts with 9, 10 and 10 pieces; each passes all 9 live checks in the current build. |
 | Interaction | Orbit/zoom, click to select, drag on the floor plane with 0.1 m snap, 90° rotation, remove, undo/redo, reset, three camera presets, and a 2D plan with click/Tab selection. |
-| Checks | Room boundary, fixed volumes, door swing / bathroom access / kitchen aisle, furniture overlap, sloped-roof headroom (+0.08 m), window strips (≤0.95 m), budget, programme, and BFS circulation (0.70 m). |
+| Checks | Room boundary, fixed volumes, door swing / bathroom access / kitchen aisle, furniture overlap, sloped-roof headroom (+0.08 m), window strips (0.50–0.55 m deep; ≤0.95 m high), budget, programme, and BFS circulation (0.70 m). |
 | Circulation | A 0.1 m grid BFS inflates every solid object by 0.35 m, then routes from the entry to the kitchen and bathroom. The route can be shown in 3D and on the plan. |
 | Outputs | UTF-8 JSON layout export with schema `attic42-layout/1`; current 3D view as PNG. |
 | Responsive UI | Desktop panels at 1440 px; 390 px phone framing with the scene above the inspector sheet. |

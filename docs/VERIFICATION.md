@@ -50,7 +50,7 @@ travel-distance estimate; it is a deterministic connectivity witness.
 
 The Chromium checks exercise:
 
-1. WebGL canvas presence, ready time (4.70 s in the last software-rendered run;
+1. WebGL canvas presence, ready time (4.39 s in the last software-rendered run;
    4.0–4.7 s across the recorded runs) and initial A scheme.
 2. B / C / A mode switching and the three scheme budgets.
 3. A real pointer drag of a projected desk, followed by undo.

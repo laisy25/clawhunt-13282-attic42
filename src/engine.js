@@ -332,7 +332,7 @@ export function evaluate(code, items) {
       id: 'windows',
       label: '窗边净空',
       ok: windowHits.length === 0,
-      detail: windowHits.length === 0 ? '两扇窗的 0.55m 前区无高家具' : `${windowHits.join('、')} 被高家具遮挡`,
+      detail: windowHits.length === 0 ? '两扇窗前带（0.50–0.55m）无高家具' : `${windowHits.join('、')} 被高家具遮挡`,
     },
     {
       id: 'budget',

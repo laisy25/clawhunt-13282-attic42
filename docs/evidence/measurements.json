@@ -109,7 +109,7 @@
         "id": "windows",
         "label": "窗边净空",
         "ok": true,
-        "detail": "两扇窗的 0.55m 前区无高家具"
+        "detail": "两扇窗前带（0.50–0.55m）无高家具"
       },
       {
         "id": "budget",
@@ -258,7 +258,7 @@
         "id": "windows",
         "label": "窗边净空",
         "ok": true,
-        "detail": "两扇窗的 0.55m 前区无高家具"
+        "detail": "两扇窗前带（0.50–0.55m）无高家具"
       },
       {
         "id": "budget",
@@ -407,7 +407,7 @@
         "id": "windows",
         "label": "窗边净空",
         "ok": true,
-        "detail": "两扇窗的 0.55m 前区无高家具"
+        "detail": "两扇窗前带（0.50–0.55m）无高家具"
       },
       {
         "id": "budget",
@@ -441,7 +441,7 @@
   },
   "scene": {
     "debug": {
-      "frames": 63,
+      "frames": 59,
       "groups": 10,
       "selectedKey": "desk"
     },
@@ -560,7 +560,7 @@
         "id": "windows",
         "label": "窗边净空",
         "ok": true,
-        "detail": "两扇窗的 0.55m 前区无高家具"
+        "detail": "两扇窗前带（0.50–0.55m）无高家具"
       },
       {
         "id": "budget",
