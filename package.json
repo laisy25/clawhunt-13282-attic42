@@ -1,0 +1,32 @@
+{
+  "name": "attic42-preview",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "ATTIC 42 — bid-stage 3D interior-layout technical preview",
+  "license": "MIT",
+  "author": "laisy25",
+  "homepage": "https://laisy25.github.io/clawhunt-13282-attic42/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/laisy25/clawhunt-13282-attic42.git"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test tests/*.test.mjs",
+    "check": "npm test && npm run build && npm run test:e2e",
+    "test:e2e": "node tests/browser-smoke.mjs",
+    "evidence": "node scripts/capture-evidence.mjs",
+    "deploy": "npm run build && gh-pages -d dist --branch gh-pages --dotfiles"
+  },
+  "dependencies": {
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0",
+    "playwright-core": "1.66.1",
+    "vite": "8.4.5"
+  }
+}

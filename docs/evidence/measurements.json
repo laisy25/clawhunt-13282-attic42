@@ -1,0 +1,595 @@
+{
+  "A": {
+    "mode": "A",
+    "modeName": "独居",
+    "items": [
+      {
+        "key": "bed",
+        "type": "bed140",
+        "x": 3.45,
+        "z": 1.3,
+        "rot": 0
+      },
+      {
+        "key": "desk",
+        "type": "desk140",
+        "x": 2.7,
+        "z": 6.025,
+        "rot": 0
+      },
+      {
+        "key": "chair",
+        "type": "chair",
+        "x": 2.4,
+        "z": 5.325,
+        "rot": 0
+      },
+      {
+        "key": "wardrobe",
+        "type": "wardrobe",
+        "x": 0.3,
+        "z": 3.05,
+        "rot": 90
+      },
+      {
+        "key": "bookshelf",
+        "type": "bookshelf",
+        "x": 4.175,
+        "z": 5.6,
+        "rot": 270
+      },
+      {
+        "key": "sofa",
+        "type": "sofa",
+        "x": 5.325,
+        "z": 0.775,
+        "rot": 0
+      },
+      {
+        "key": "coffee",
+        "type": "coffeeTable",
+        "x": 5.3,
+        "z": 1.7,
+        "rot": 0
+      },
+      {
+        "key": "lamp",
+        "type": "floorLamp",
+        "x": 6.35,
+        "z": 2.5,
+        "rot": 0
+      },
+      {
+        "key": "rug",
+        "type": "rug",
+        "x": 4.9,
+        "z": 1.4,
+        "rot": 0
+      }
+    ],
+    "selectedKey": "desk",
+    "interaction": "edit",
+    "routesVisible": false,
+    "view": "overview",
+    "valid": true,
+    "passed": 9,
+    "totalChecks": 9,
+    "checks": [
+      {
+        "id": "bounds",
+        "label": "房间边界",
+        "ok": true,
+        "detail": "9 件家具均在 L 形边界内"
+      },
+      {
+        "id": "fixed",
+        "label": "固定体块",
+        "ok": true,
+        "detail": "未碰卫浴、厨房与结构柱"
+      },
+      {
+        "id": "reserved",
+        "label": "门扇与操作带",
+        "ok": true,
+        "detail": "入户门、卫浴门、厨房操作带畅通"
+      },
+      {
+        "id": "overlap",
+        "label": "家具碰撞",
+        "ok": true,
+        "detail": "实体家具两两不重叠"
+      },
+      {
+        "id": "roof",
+        "label": "斜顶净高",
+        "ok": true,
+        "detail": "最高点 + 0.08m 均在斜顶之下"
+      },
+      {
+        "id": "windows",
+        "label": "窗边净空",
+        "ok": true,
+        "detail": "两扇窗的 0.55m 前区无高家具"
+      },
+      {
+        "id": "budget",
+        "label": "家具预算",
+        "ok": true,
+        "detail": "¥12,770 / ¥13,500"
+      },
+      {
+        "id": "programs",
+        "label": "空间程序",
+        "ok": true,
+        "detail": "4/4 组空间程序齐备"
+      },
+      {
+        "id": "circulation",
+        "label": "0.70m 主通道",
+        "ok": true,
+        "detail": "入口可达厨房与卫浴"
+      }
+    ],
+    "metrics": {
+      "usedArea": 7.4674000000000005,
+      "budget": 12770,
+      "budgetCap": 13500,
+      "remaining": 730,
+      "storage": 1265,
+      "pathLength": 12.700000000000001,
+      "windowsClear": 2,
+      "windowsTotal": 2
+    }
+  },
+  "B": {
+    "mode": "B",
+    "modeName": "双人",
+    "items": [
+      {
+        "key": "bed",
+        "type": "bed180",
+        "x": 3.65,
+        "z": 1.3,
+        "rot": 0
+      },
+      {
+        "key": "desk",
+        "type": "desk160",
+        "x": 2.65,
+        "z": 6,
+        "rot": 0
+      },
+      {
+        "key": "chair-1",
+        "type": "chair",
+        "x": 2.2,
+        "z": 5.325,
+        "rot": 0
+      },
+      {
+        "key": "chair-2",
+        "type": "chair",
+        "x": 3.05,
+        "z": 5.325,
+        "rot": 0
+      },
+      {
+        "key": "wardrobe",
+        "type": "wardrobe",
+        "x": 0.3,
+        "z": 3.05,
+        "rot": 90
+      },
+      {
+        "key": "bookshelf",
+        "type": "bookshelf",
+        "x": 4.175,
+        "z": 5.6,
+        "rot": 270
+      },
+      {
+        "key": "sofa",
+        "type": "sofa",
+        "x": 5.475,
+        "z": 0.775,
+        "rot": 0
+      },
+      {
+        "key": "coffee",
+        "type": "coffeeTable",
+        "x": 5.4,
+        "z": 1.7,
+        "rot": 0
+      },
+      {
+        "key": "lamp",
+        "type": "floorLamp",
+        "x": 6.35,
+        "z": 2.5,
+        "rot": 0
+      },
+      {
+        "key": "rug",
+        "type": "rug",
+        "x": 5,
+        "z": 1.4,
+        "rot": 0
+      }
+    ],
+    "selectedKey": "desk",
+    "interaction": "edit",
+    "routesVisible": false,
+    "view": "overview",
+    "valid": true,
+    "passed": 9,
+    "totalChecks": 9,
+    "checks": [
+      {
+        "id": "bounds",
+        "label": "房间边界",
+        "ok": true,
+        "detail": "10 件家具均在 L 形边界内"
+      },
+      {
+        "id": "fixed",
+        "label": "固定体块",
+        "ok": true,
+        "detail": "未碰卫浴、厨房与结构柱"
+      },
+      {
+        "id": "reserved",
+        "label": "门扇与操作带",
+        "ok": true,
+        "detail": "入户门、卫浴门、厨房操作带畅通"
+      },
+      {
+        "id": "overlap",
+        "label": "家具碰撞",
+        "ok": true,
+        "detail": "实体家具两两不重叠"
+      },
+      {
+        "id": "roof",
+        "label": "斜顶净高",
+        "ok": true,
+        "detail": "最高点 + 0.08m 均在斜顶之下"
+      },
+      {
+        "id": "windows",
+        "label": "窗边净空",
+        "ok": true,
+        "detail": "两扇窗的 0.55m 前区无高家具"
+      },
+      {
+        "id": "budget",
+        "label": "家具预算",
+        "ok": true,
+        "detail": "¥14,350 / ¥15,000"
+      },
+      {
+        "id": "programs",
+        "label": "空间程序",
+        "ok": true,
+        "detail": "4/4 组空间程序齐备"
+      },
+      {
+        "id": "circulation",
+        "label": "0.70m 主通道",
+        "ok": true,
+        "detail": "入口可达厨房与卫浴"
+      }
+    ],
+    "metrics": {
+      "usedArea": 8.779899999999998,
+      "budget": 14350,
+      "budgetCap": 15000,
+      "remaining": 650,
+      "storage": 1280,
+      "pathLength": 12.700000000000001,
+      "windowsClear": 2,
+      "windowsTotal": 2
+    }
+  },
+  "C": {
+    "mode": "C",
+    "modeName": "留客",
+    "items": [
+      {
+        "key": "bed",
+        "type": "bed140",
+        "x": 3.45,
+        "z": 1.3,
+        "rot": 0
+      },
+      {
+        "key": "guest",
+        "type": "guestBed",
+        "x": 2.95,
+        "z": 6.1,
+        "rot": 90
+      },
+      {
+        "key": "desk",
+        "type": "desk140",
+        "x": 6.625,
+        "z": 1,
+        "rot": 270
+      },
+      {
+        "key": "chair",
+        "type": "chair",
+        "x": 5.9,
+        "z": 0.95,
+        "rot": 90
+      },
+      {
+        "key": "wardrobe",
+        "type": "wardrobe",
+        "x": 0.3,
+        "z": 3.05,
+        "rot": 90
+      },
+      {
+        "key": "bookshelf",
+        "type": "bookshelf",
+        "x": 4.175,
+        "z": 5.6,
+        "rot": 270
+      },
+      {
+        "key": "sofa",
+        "type": "sofa",
+        "x": 6.025,
+        "z": 2.225,
+        "rot": 0
+      },
+      {
+        "key": "bench",
+        "type": "bench",
+        "x": 3.55,
+        "z": 2.65,
+        "rot": 0
+      },
+      {
+        "key": "lamp",
+        "type": "floorLamp",
+        "x": 0.45,
+        "z": 4.4,
+        "rot": 0
+      },
+      {
+        "key": "rug",
+        "type": "rug",
+        "x": 5,
+        "z": 1.5,
+        "rot": 0
+      }
+    ],
+    "selectedKey": "desk",
+    "interaction": "edit",
+    "routesVisible": false,
+    "view": "overview",
+    "valid": true,
+    "passed": 9,
+    "totalChecks": 9,
+    "checks": [
+      {
+        "id": "bounds",
+        "label": "房间边界",
+        "ok": true,
+        "detail": "10 件家具均在 L 形边界内"
+      },
+      {
+        "id": "fixed",
+        "label": "固定体块",
+        "ok": true,
+        "detail": "未碰卫浴、厨房与结构柱"
+      },
+      {
+        "id": "reserved",
+        "label": "门扇与操作带",
+        "ok": true,
+        "detail": "入户门、卫浴门、厨房操作带畅通"
+      },
+      {
+        "id": "overlap",
+        "label": "家具碰撞",
+        "ok": true,
+        "detail": "实体家具两两不重叠"
+      },
+      {
+        "id": "roof",
+        "label": "斜顶净高",
+        "ok": true,
+        "detail": "最高点 + 0.08m 均在斜顶之下"
+      },
+      {
+        "id": "windows",
+        "label": "窗边净空",
+        "ok": true,
+        "detail": "两扇窗的 0.55m 前区无高家具"
+      },
+      {
+        "id": "budget",
+        "label": "家具预算",
+        "ok": true,
+        "detail": "¥14,350 / ¥14,500"
+      },
+      {
+        "id": "programs",
+        "label": "空间程序",
+        "ok": true,
+        "detail": "5/5 组空间程序齐备"
+      },
+      {
+        "id": "circulation",
+        "label": "0.70m 主通道",
+        "ok": true,
+        "detail": "入口可达厨房与卫浴"
+      }
+    ],
+    "metrics": {
+      "usedArea": 9.2104,
+      "budget": 14350,
+      "budgetCap": 14500,
+      "remaining": 150,
+      "storage": 1525,
+      "pathLength": 12.700000000000001,
+      "windowsClear": 2,
+      "windowsTotal": 2
+    }
+  },
+  "scene": {
+    "debug": {
+      "frames": 63,
+      "groups": 10,
+      "selectedKey": "desk"
+    },
+    "canvas": {
+      "width": 1440,
+      "height": 824
+    }
+  },
+  "mobile": {
+    "mode": "A",
+    "modeName": "独居",
+    "items": [
+      {
+        "key": "bed",
+        "type": "bed140",
+        "x": 3.45,
+        "z": 1.3,
+        "rot": 0
+      },
+      {
+        "key": "desk",
+        "type": "desk140",
+        "x": 2.7,
+        "z": 6.025,
+        "rot": 0
+      },
+      {
+        "key": "chair",
+        "type": "chair",
+        "x": 2.4,
+        "z": 5.325,
+        "rot": 0
+      },
+      {
+        "key": "wardrobe",
+        "type": "wardrobe",
+        "x": 0.3,
+        "z": 3.05,
+        "rot": 90
+      },
+      {
+        "key": "bookshelf",
+        "type": "bookshelf",
+        "x": 4.175,
+        "z": 5.6,
+        "rot": 270
+      },
+      {
+        "key": "sofa",
+        "type": "sofa",
+        "x": 5.325,
+        "z": 0.775,
+        "rot": 0
+      },
+      {
+        "key": "coffee",
+        "type": "coffeeTable",
+        "x": 5.3,
+        "z": 1.7,
+        "rot": 0
+      },
+      {
+        "key": "lamp",
+        "type": "floorLamp",
+        "x": 6.35,
+        "z": 2.5,
+        "rot": 0
+      },
+      {
+        "key": "rug",
+        "type": "rug",
+        "x": 4.9,
+        "z": 1.4,
+        "rot": 0
+      }
+    ],
+    "selectedKey": "desk",
+    "interaction": "edit",
+    "routesVisible": false,
+    "view": "overview",
+    "valid": true,
+    "passed": 9,
+    "totalChecks": 9,
+    "checks": [
+      {
+        "id": "bounds",
+        "label": "房间边界",
+        "ok": true,
+        "detail": "9 件家具均在 L 形边界内"
+      },
+      {
+        "id": "fixed",
+        "label": "固定体块",
+        "ok": true,
+        "detail": "未碰卫浴、厨房与结构柱"
+      },
+      {
+        "id": "reserved",
+        "label": "门扇与操作带",
+        "ok": true,
+        "detail": "入户门、卫浴门、厨房操作带畅通"
+      },
+      {
+        "id": "overlap",
+        "label": "家具碰撞",
+        "ok": true,
+        "detail": "实体家具两两不重叠"
+      },
+      {
+        "id": "roof",
+        "label": "斜顶净高",
+        "ok": true,
+        "detail": "最高点 + 0.08m 均在斜顶之下"
+      },
+      {
+        "id": "windows",
+        "label": "窗边净空",
+        "ok": true,
+        "detail": "两扇窗的 0.55m 前区无高家具"
+      },
+      {
+        "id": "budget",
+        "label": "家具预算",
+        "ok": true,
+        "detail": "¥12,770 / ¥13,500"
+      },
+      {
+        "id": "programs",
+        "label": "空间程序",
+        "ok": true,
+        "detail": "4/4 组空间程序齐备"
+      },
+      {
+        "id": "circulation",
+        "label": "0.70m 主通道",
+        "ok": true,
+        "detail": "入口可达厨房与卫浴"
+      }
+    ],
+    "metrics": {
+      "usedArea": 7.4674000000000005,
+      "budget": 12770,
+      "budgetCap": 13500,
+      "remaining": 730,
+      "storage": 1265,
+      "pathLength": 12.700000000000001,
+      "windowsClear": 2,
+      "windowsTotal": 2
+    }
+  }
+}

@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="栖居 42：一间 42 平方米斜顶公寓的三种布置。拖拽家具，实时检查碰撞、斜顶净高、窗边净空、预算与 0.7 米主通道。"
+    />
+    <meta name="theme-color" content="#e9e2d5" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <title>栖居 42 · 斜顶公寓的三态布置</title>
+  </head>
+  <body>
+    <div id="app">
+      <header class="topbar">
+        <div class="brand">
+          <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+            <path d="M5 27 24 9l19 18" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M11 26v13h10V28h6v11h10V26" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M18 39v-8M30 39v-8" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" />
+            <circle cx="37" cy="15" r="3.2" fill="currentColor" opacity=".9" />
+          </svg>
+          <div>
+            <div class="brand-title">栖居 42</div>
+            <div class="brand-sub">ATTIC APARTMENT / 3 LAYOUTS</div>
+          </div>
+        </div>
+
+        <nav class="mode-tabs" id="modeTabs" role="tablist" aria-label="布置模式"></nav>
+
+        <div class="top-actions">
+          <button class="tool-button" id="routeToggle" type="button" aria-pressed="false" aria-label="显示或隐藏 0.70 米主通道路由">
+            <span class="route-icon" aria-hidden="true"></span><span class="tool-label">动线</span>
+          </button>
+          <button class="tool-button" id="interactionToggle" type="button" title="切换布置 / 环视" aria-label="切换布置或环视操作模式">
+            <span id="interactionIcon" aria-hidden="true">✥</span><span class="tool-label" id="interactionLabel">布置</span>
+          </button>
+          <button class="tool-button icon-only" id="undoBtn" type="button" title="撤销 (Ctrl+Z)" aria-label="撤销">
+            <span aria-hidden="true">↶</span>
+          </button>
+          <button class="tool-button icon-only" id="redoBtn" type="button" title="重做 (Ctrl+Shift+Z)" aria-label="重做">
+            <span aria-hidden="true">↷</span>
+          </button>
+          <button class="tool-button" id="resetBtn" type="button" aria-label="重置当前方案为初始布置">
+            <span class="tool-label">重置</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="stage" id="stage">
+        <div class="canvas-host" id="canvasHost"></div>
+        <div class="vignette" aria-hidden="true"></div>
+
+        <aside class="panel left-panel" aria-label="方案信息">
+          <div class="panel-topline">
+            <span>PLAN / 1:100</span>
+            <span id="areaLabel">42.0 M²</span>
+          </div>
+          <div class="minimap" id="minimap" role="group" aria-label="二维布置平面，可用 Tab 选择家具"></div>
+
+          <section class="panel-section">
+            <div class="section-head">
+              <h2>空间程序</h2>
+              <span id="programCount">0/0</span>
+            </div>
+            <div class="program-list" id="programList"></div>
+          </section>
+
+          <section class="panel-section budget-section">
+            <div class="section-head">
+              <h2>家具预算</h2>
+              <span id="remainingLabel">—</span>
+            </div>
+            <div class="budget-line">
+              <b id="budgetValue">¥—</b>
+              <span id="budgetCap">/ ¥—</span>
+            </div>
+            <div class="budget-track" aria-hidden="true"><div id="budgetFill"></div></div>
+          </section>
+
+          <section class="panel-section note-section">
+            <div class="section-head">
+              <h2>方案注记</h2>
+              <span id="noteMeta">FIXED 3</span>
+            </div>
+            <p class="mode-blurb" id="modeBlurb"></p>
+            <div class="legend">
+              <div class="legend-row"><i class="legend-mark square"></i><span>高柜净高需 ≥ 2.28m</span></div>
+              <div class="legend-row"><i class="legend-mark line"></i><span>窗边 0.55m 仅容 ≤ 0.95m 家具</span></div>
+              <div class="legend-row"><i class="legend-mark dotted"></i><span>入口到厨房 / 卫浴 0.70m 净宽</span></div>
+            </div>
+          </section>
+
+          <div class="small-note">
+            42.0㎡ 建筑面积 · 斜顶 2.0→4.3m<br />9 项实时检查 · 0.70m 净宽
+          </div>
+        </aside>
+
+        <aside class="panel right-panel" aria-label="选中家具与验收检查">
+          <div class="panel-topline">
+            <span>INSPECTOR</span>
+            <span class="status-pill" id="statusPill">—</span>
+          </div>
+          <div id="inspector" class="inspector"></div>
+
+          <section class="panel-section checks-section">
+            <div class="section-head">
+              <h2>验收检查</h2>
+              <span id="checksCount">—</span>
+            </div>
+            <div class="checks-list" id="checksList"></div>
+          </section>
+
+          <div class="metrics-grid" id="metricsGrid"></div>
+
+          <div class="export-row">
+            <button class="export-button" id="exportJson" type="button">导出 JSON</button>
+            <button class="export-button" id="exportPng" type="button">保存视图</button>
+          </div>
+          <div class="small-note provenance">
+            技术样片 · 原创合成 · AI 制作<br />不含真实委托、真人署名或个人数据<br />
+            <a href="https://github.com/laisy25/clawhunt-13282-attic42" target="_blank" rel="noopener">源码与许可</a>
+          </div>
+        </aside>
+
+        <div class="stage-footer">
+          <div class="quote" id="modeQuote"></div>
+          <div class="view-row">
+            <div class="view-chips" role="group" aria-label="相机视角">
+              <button type="button" data-view="overview" class="active">总览</button>
+              <button type="button" data-view="window">窗边</button>
+              <button type="button" data-view="entry">入口</button>
+            </div>
+            <div class="hint" id="hint">拖动家具 · R 旋转 · 右键环视 · 滚轮缩放</div>
+          </div>
+        </div>
+
+        <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+        <div class="fallback" id="fallback" hidden>
+          <div class="fallback-card">
+            <div class="fallback-kicker">3D UNAVAILABLE</div>
+            <h1>这个浏览器没有给出 WebGL2 画布</h1>
+            <p>平面图、预算与九项检查仍可使用；要查看三维场景，请用近期 Chrome / Edge 打开，并确认硬件加速已开启。</p>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <noscript>此演示需要 JavaScript 才能生成三维场景和实时检查。</noscript>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
